@@ -1,6 +1,6 @@
 1. Generate Numbers from 1 to 10 using recusive cte.
 
-2. Find Departments Having More Than 2 Employees
+2. Display the employee(s) who earn the maximum salary in their department.
 
 3. Find Employees Joined After Department Average Joining Year
 
